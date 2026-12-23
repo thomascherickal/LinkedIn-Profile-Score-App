@@ -1,0 +1,32 @@
+[
+ {
+  "title": "The Contrarian Take",
+  "hook": "Unpopular opinion: [Legacy view or common wisdom] is complete career suicide.\n\nHere is what the top 1% of builders actually do:",
+  "body": "\n\n1. [Step one: contrarian assertion]\n2. [Step two: unique proof element]\n3. [Step three: action step]\n\nStop following advice from the 2010s.\n\nThe game has changed.",
+  "cta": "💬 Disagree? Let's discuss in the comments."
+ },
+ {
+  "title": "The Behind-the-Scenes Case Study",
+  "hook": "We just scaled [Project/System] by 10x in under [Timeframe].\n\nNo huge budgets. No massive engineering teams.\n\nHere is the exact technical breakdown of what we built:",
+  "body": "\n\n▸ The Bottleneck: [Problem specification]\n▸ The Architecture: [Framework/Platform details]\n▸ The Result: [Explicit business KPI/metric improvement]\n\nWe documented the entire playbook so you don't have to repeat our mistakes.",
+  "cta": "💬 Want the full architecture drawing? Drop a 'PLAYBOOK' in comments and I'll send it."
+ },
+ {
+  "title": "The Lessons Learned Blueprint",
+  "hook": "I spent [Number] years in [Industry] working alongside top tech leaders.\n\nHere are 3 harsh truths about [Skill/Discipline] they won't tell you in bootcamps:",
+  "body": "\n\n⚡ 1. [Truth One: Outcome over tools]\n⚡ 2. [Truth Two: Code represents liabilities, systems are assets]\n⚡ 3. [Truth Three: Networking beats hard skills]\n\nWhich of these resonates most with your career?",
+  "cta": "💬 Drop a comment below, I'd love to know."
+ },
+ {
+  "title": "The Step-by-Step Tutorial",
+  "hook": "Most teams spend [Amount of money/Time] configuring [Complex Task].\n\nYou can architect this in under 5 minutes with [Tool/Framework].\n\nHere is the step-by-step masterclass:",
+  "body": "\n\n✔ Step 1: Initialize [Action details]\n✔ Step 2: Configure [Code details]\n✔ Step 3: Verify [Metric details]\n\nSave this post for your next blueprint run.",
+  "cta": "💬 Need help with your stack? DM me 'AUDIT'."
+ },
+ {
+  "title": "The Future Trend Announcement",
+  "hook": "Generative AI is rendering [Traditional Skill] completely obsolete by [Year].\n\nIf you aren't adapting to [Future Skill], you are building legacy debt.\n\nHere is where the puck is going:",
+  "body": "\n\n▸ The Transition: [Description of industry paradigm shift]\n▸ The Stack: [Which modern components are taking over]\n▸ The Prep: [What you should learn this weekend]\n\nThe builders who master this now will command absolute authority.",
+  "cta": "💬 How is your organization preparing? Let's share insights."
+ }
+]
