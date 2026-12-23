@@ -1,6 +1,6 @@
 /* Offline support for LinkedIn Authority & Identity Suite: the app shell is cached on install, pages load network-first, assets stale-while-revalidate. */
-const CACHE = 'linkedin-suite-v1';
-const SHELL = ["./", "index.html", "manifest.webmanifest", "pwa-register.js", "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png", "styles.css", "expert_system.js", "roles_db.txt"];
+const CACHE = 'linkedin-suite-v2';
+const SHELL = ["./", "index.html", "manifest.webmanifest", "pwa-register.js", "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png", "styles.css", "roles_db.txt", "expert/core.js", "expert/profile-sections.js", "expert/profile-parser.js", "expert/identity.js", "expert/headlines.js", "expert/sections.js", "expert/sections-more.js", "expert/post-score.js", "expert/post.js", "expert/post-improve.js", "expert/roles-gap.js", "expert/roles-checklist.js", "expert/roles-db.js", "app/state.js", "app/verdicts.js", "app/careers-menus.js", "app/careers-select.js", "app/careers-header.js", "app/careers-sync.js", "app/careers-pills.js", "app/pdf-text.js", "app/workspace.js", "app/pdf-parse.js", "app/nav.js", "app/dashboard.js", "app/results.js", "app/chart.js", "app/headlines-ui.js", "app/post-ui.js", "app/gaps-gauges.js", "app/gaps-tags.js", "app/gaps-check.js", "app/checklist.js", "app/checklist-sim.js", "app/session.js", "app/main.js", "data/dictionaries.json", "data/blueprints.json"];
 const STATIC_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com', 'cdn.jsdelivr.net', 'cdnjs.cloudflare.com', 'cdn.tailwindcss.com', 'unpkg.com'];
 
 self.addEventListener('install', (event) => {

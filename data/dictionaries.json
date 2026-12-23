@@ -1,0 +1,2066 @@
+{
+ "passiveVerbs": [
+  "responsible for",
+  "duties included",
+  "managed",
+  "worked on",
+  "helped",
+  "assisted",
+  "handled",
+  "was in charge of",
+  "participated in"
+ ],
+ "highImpactVerbs": [
+  "architected",
+  "spearheaded",
+  "scaled",
+  "delivered",
+  "deployed",
+  "engineered",
+  "optimized",
+  "10x",
+  "transformed",
+  "pioneered",
+  "championed",
+  "galvanized",
+  "orchestrated"
+ ],
+ "futuristKeywords": [
+  "AI",
+  "Generative AI",
+  "LLM",
+  "Machine Learning",
+  "Systems Architecture",
+  "Automation",
+  "Strategic Foresight",
+  "Digital Transformation",
+  "Web3",
+  "Quantum",
+  "Rust",
+  "Mojo",
+  "RAG",
+  "Agentic AI"
+ ],
+ "basicSkills": [
+  "Microsoft Word",
+  "Excel",
+  "PowerPoint",
+  "Teamwork",
+  "Communication",
+  "HTML",
+  "CSS",
+  "Data Entry",
+  "Office",
+  "Social Media"
+ ],
+ "roles": {
+  "ai_ml_engineer": {
+   "title": "AI/ML Engineer & Architect",
+   "required": [
+    "LLM",
+    "Generative AI",
+    "PyTorch",
+    "TensorFlow",
+    "RAG",
+    "Vector Database",
+    "Fine-Tuning",
+    "Mojo",
+    "Python",
+    "Machine Learning",
+    "Transformer",
+    "NLP",
+    "Model Deployment",
+    "Agentic AI",
+    "LangChain"
+   ],
+   "legacy": [
+    "Excel",
+    "Word",
+    "HTML",
+    "CSS",
+    "Data Entry",
+    "WordPress"
+   ],
+   "marketDescription": "AI/ML positions demand cutting-edge engineering depth. Generic coding skills are baseline; high-impact roles look for concrete model orchestration, fine-tuning, and semantic database capabilities."
+  },
+  "full_stack_dev": {
+   "title": "Senior Full-Stack Developer",
+   "required": [
+    "React",
+    "Next.js",
+    "Node.js",
+    "TypeScript",
+    "GraphQL",
+    "PostgreSQL",
+    "Docker",
+    "AWS",
+    "System Architecture",
+    "CI/CD",
+    "Serverless",
+    "Tailwind",
+    "Redis",
+    "Microservices",
+    "Kubernetes"
+   ],
+   "legacy": [
+    "jQuery",
+    "Dreamweaver",
+    "Bootstrap",
+    "HTML",
+    "CSS",
+    "Frontpage"
+   ],
+   "marketDescription": "Senior product engineering roles require architecture maturity, cloud deployment systems, and modern modular frameworks over simple markup styling."
+  },
+  "product_leader": {
+   "title": "Product Leader (PM/Director)",
+   "required": [
+    "Product Strategy",
+    "Roadmap",
+    "UX Research",
+    "Agile",
+    "Metrics & Analytics",
+    "A/B Testing",
+    "Growth Hacking",
+    "SQL",
+    "Stakeholder Management",
+    "Customer Discovery",
+    "Market Analysis",
+    "Scrum",
+    "SaaS",
+    "Product-Led Growth"
+   ],
+   "legacy": [
+    "Excel",
+    "PowerPoint",
+    "Meeting Scheduling",
+    "Note Taking",
+    "Data Entry"
+   ],
+   "marketDescription": "Product leaders must shift narratives from 'managing tasks' to 'owning business outcomes' and 'defining strategic vision'. High-impact metrics override administrative skills."
+  },
+  "growth_marketer": {
+   "title": "Growth Marketer & Copywriter",
+   "required": [
+    "SEO",
+    "SEM",
+    "Conversion Rate Optimization",
+    "CRO",
+    "A/B Testing",
+    "Copywriting",
+    "Content Strategy",
+    "Google Analytics",
+    "Lead Generation",
+    "Email Marketing",
+    "Paid Acquisition",
+    "SQL",
+    "Brand Positioning",
+    "Influencer Marketing"
+   ],
+   "legacy": [
+    "Social Media Posting",
+    "Microsoft Word",
+    "Canva",
+    "Typing",
+    "Event Planning"
+   ],
+   "marketDescription": "Growth marketing demands data-driven analytical prowess and narrative architecture, moving away from simple passive community posting."
+  },
+  "strategy_consultant": {
+   "title": "Enterprise Strategy Consultant",
+   "required": [
+    "Strategic Foresight",
+    "Digital Transformation",
+    "Enterprise Architecture",
+    "B2B Consulting",
+    "M&A",
+    "Financial Modeling",
+    "Change Management",
+    "Executive Coaching",
+    "Operations Strategy",
+    "Risk Management",
+    "Market Entry",
+    "Corporate Strategy"
+   ],
+   "legacy": [
+    "Excel",
+    "PowerPoint",
+    "Typing",
+    "Filing",
+    "Data Entry"
+   ],
+   "marketDescription": "High-ticket strategic consulting relies on heavy business transformation authority, foresight frameworks, and specialized corporate value blueprints."
+  },
+  "data_scientist": {
+   "title": "Data Scientist",
+   "required": [
+    "Python",
+    "SQL",
+    "Pandas",
+    "NumPy",
+    "Scikit-Learn",
+    "Data Modeling",
+    "Statistical Analysis",
+    "Machine Learning",
+    "Data Visualization",
+    "A/B Testing",
+    "Jupyter",
+    "R",
+    "Tableau",
+    "Feature Engineering"
+   ],
+   "legacy": [
+    "Excel",
+    "PowerPoint",
+    "Data Entry",
+    "Word",
+    "Filing"
+   ],
+   "marketDescription": "Data Scientists leverage quantitative algorithms and hypothesis testing. Diluting profiles with basic spreadsheets masks your core predictive modeling capabilities."
+  },
+  "devops_engineer": {
+   "title": "DevOps & Infrastructure Engineer",
+   "required": [
+    "Docker",
+    "Kubernetes",
+    "CI/CD",
+    "Jenkins",
+    "GitHub Actions",
+    "Terraform",
+    "AWS",
+    "Linux",
+    "Bash",
+    "Ansible",
+    "Prometheus",
+    "Grafana",
+    "CloudFormation",
+    "Infrastructure as Code",
+    "SRE"
+   ],
+   "legacy": [
+    "HTML",
+    "CSS",
+    "Manual Testing",
+    "FTP",
+    "Dreamweaver"
+   ],
+   "marketDescription": "DevOps thrives on automation, reliability engineering (SRE), and codifying environments. Highlight systemic scale rather than legacy design and markup skills."
+  },
+  "cybersecurity_analyst": {
+   "title": "Cybersecurity Analyst",
+   "required": [
+    "SIEM",
+    "Penetration Testing",
+    "Incident Response",
+    "Wireshark",
+    "Network Security",
+    "Vulnerability Assessment",
+    "OWASP",
+    "Firewalls",
+    "IAM",
+    "SOC",
+    "Threat Intelligence",
+    "Cryptography",
+    "CISSP",
+    "CEH"
+   ],
+   "legacy": [
+    "Excel",
+    "Customer Support",
+    "Data Entry",
+    "Word"
+   ],
+   "marketDescription": "Security experts are defensive architects. Recruiter searches focus heavily on threat mitigation frameworks, access modeling (IAM), and formal certification keywords."
+  },
+  "ux_ui_designer": {
+   "title": "UX/UI Product Designer",
+   "required": [
+    "Figma",
+    "User Research",
+    "Wireframing",
+    "Prototyping",
+    "Design Systems",
+    "Information Architecture",
+    "User Journeys",
+    "Visual Design",
+    "Adobe XD",
+    "Interaction Design",
+    "Usability Testing",
+    "UI Components",
+    "Heuristic Evaluation"
+   ],
+   "legacy": [
+    "HTML",
+    "CSS",
+    "Frontpage",
+    "Data Entry",
+    "Photoshop Crop"
+   ],
+   "marketDescription": "Designers focus on strategic user journeys and visual design systems. Avoid listing front-end coding unless you target technical hybrid engineering tracks."
+  },
+  "cloud_architect": {
+   "title": "Cloud Enterprise Architect",
+   "required": [
+    "AWS",
+    "Azure",
+    "GCP",
+    "Cloud Architecture",
+    "Microservices",
+    "Serverless",
+    "IAM",
+    "VPC",
+    "Multi-Cloud",
+    "Cloud Migration",
+    "Enterprise Security",
+    "Disaster Recovery",
+    "Cost Optimization"
+   ],
+   "legacy": [
+    "Excel",
+    "HTML",
+    "WordPress",
+    "FTP",
+    "cPanel"
+   ],
+   "marketDescription": "Enterprise Cloud Architects design highly-available global topologies. Shift the focus from basic file management or website templates to scalable cloud governance."
+  },
+  "blockchain_developer": {
+   "title": "Blockchain & Web3 Developer",
+   "required": [
+    "Solidity",
+    "Ethereum",
+    "Smart Contracts",
+    "Cryptography",
+    "Rust",
+    "Web3.js",
+    "Ethers.js",
+    "Hardhat",
+    "DeFi",
+    "NFTs",
+    "Consensus Algorithms",
+    "Hyperledger",
+    "IPFS",
+    "dApps"
+   ],
+   "legacy": [
+    "WordPress",
+    "HTML",
+    "CSS",
+    "PHP",
+    "SQL Server"
+   ],
+   "marketDescription": "Web3 engineering values decentralization protocols, smart contract execution security, and cryptosystem architecture above generic back-end configurations."
+  },
+  "qa_automation": {
+   "title": "QA Automation Engineer",
+   "required": [
+    "Selenium",
+    "Cypress",
+    "Playwright",
+    "Test Automation",
+    "JavaScript",
+    "Python",
+    "JUnit",
+    "CI/CD",
+    "API Testing",
+    "Postman",
+    "Regression Testing",
+    "Bug Tracking",
+    "Load Testing"
+   ],
+   "legacy": [
+    "Manual Testing",
+    "Excel",
+    "Word",
+    "Typing"
+   ],
+   "marketDescription": "Modern QA relies on code-driven programmatic regressions and browser environments. Emphasize automated suite orchestration over manual point-and-click operations."
+  },
+  "technical_writer": {
+   "title": "Technical Documentarian / Writer",
+   "required": [
+    "Technical Writing",
+    "API Documentation",
+    "Markdown",
+    "Git",
+    "Docusaurus",
+    "Swagger",
+    "OpenAPI",
+    "Technical Editing",
+    "User Guides",
+    "Release Notes",
+    "SaaS",
+    "Developer Relations",
+    "Confluence"
+   ],
+   "legacy": [
+    "Blogging",
+    "Excel",
+    "PowerPoint",
+    "Typing",
+    "Filing"
+   ],
+   "marketDescription": "Technical Communicators act as bridges between codebases and end-users. Showing API blueprinting structure and automated static tools beats general blogging."
+  },
+  "scrum_master": {
+   "title": "Certified Scrum Master",
+   "required": [
+    "Scrum",
+    "Agile",
+    "Jira",
+    "Kanban",
+    "Facilitation",
+    "Sprint Planning",
+    "Retrospectives",
+    "Product Backlog",
+    "Agile Coaching",
+    "Conflict Resolution",
+    "Scaled Agile",
+    "SAFe"
+   ],
+   "legacy": [
+    "Note Taking",
+    "Meeting Scheduling",
+    "Excel",
+    "Data Entry",
+    "Filing"
+   ],
+   "marketDescription": "Scrum Masters act as facilitators of developer throughput. Recruiter queries filter out secretaries, focusing entirely on Agile coaching and backlog leadership."
+  },
+  "seo_specialist": {
+   "title": "Technical SEO Specialist",
+   "required": [
+    "SEO",
+    "Google Search Console",
+    "Google Analytics",
+    "Keyword Research",
+    "Ahrefs",
+    "SEMrush",
+    "On-Page SEO",
+    "Technical SEO",
+    "Link Building",
+    "Schema Markup",
+    "Content Strategy",
+    "Local SEO"
+   ],
+   "legacy": [
+    "Social Media Posting",
+    "Microsoft Word",
+    "Canva",
+    "Data Entry"
+   ],
+   "marketDescription": "Search optimization relies heavily on engineering crawlers, semantics, and index tuning. Highlight crawling audits over general visual posting templates."
+  },
+  "sales_engineer": {
+   "title": "Solutions / Sales Engineer",
+   "required": [
+    "Sales Engineering",
+    "Technical Sales",
+    "B2B SaaS",
+    "Product Demos",
+    "RFP Response",
+    "Solutions Architecture",
+    "Customer Discovery",
+    "Enterprise Sales",
+    "Consultative Selling",
+    "CRM",
+    "Technical Presentations"
+   ],
+   "legacy": [
+    "Cold Calling",
+    "Excel",
+    "Data Entry",
+    "Customer Support"
+   ],
+   "marketDescription": "Sales Engineers translate technology concepts into enterprise validation cycles. Recruiters require robust architecture blueprints and consultative selling depth."
+  },
+  "solutions_architect": {
+   "title": "Solutions Architect",
+   "required": [
+    "Solutions Architecture",
+    "System Design",
+    "Enterprise Integration",
+    "B2B Architecture",
+    "SaaS Architecture",
+    "API Design",
+    "Cloud Infrastructure",
+    "Microservices",
+    "UML",
+    "Technical Strategy",
+    "Pre-Sales"
+   ],
+   "legacy": [
+    "Excel",
+    "cPanel",
+    "FTP",
+    "Manual Data Entry"
+   ],
+   "marketDescription": "Solutions Architects align organizational capabilities to systems design. Highlight modern microservices, integrations, and corporate roadmaps over server management basics."
+  },
+  "database_admin": {
+   "title": "Database Administrator (DBA)",
+   "required": [
+    "Database Administration",
+    "SQL Server",
+    "Oracle",
+    "PostgreSQL",
+    "MySQL",
+    "Performance Tuning",
+    "Backup & Recovery",
+    "NoSQL",
+    "MongoDB",
+    "Index Optimization",
+    "Database Clustering",
+    "High Availability"
+   ],
+   "legacy": [
+    "Excel",
+    "Microsoft Word",
+    "HTML",
+    "CSS",
+    "Dreamweaver"
+   ],
+   "marketDescription": "DBAs ensure database uptime, high-availability clusters, and recovery plans. Highlight indexing optimization rather than basic web spreadsheets."
+  },
+  "mobile_dev": {
+   "title": "Mobile App Developer (iOS/Android)",
+   "required": [
+    "Swift",
+    "Kotlin",
+    "Objective-C",
+    "Java",
+    "iOS Development",
+    "Android Development",
+    "React Native",
+    "Flutter",
+    "Mobile UI",
+    "App Store Publishing",
+    "CoreData",
+    "Jetpack Compose",
+    "Xcode"
+   ],
+   "legacy": [
+    "HTML",
+    "CSS",
+    "WordPress",
+    "PHP",
+    "Dreamweaver"
+   ],
+   "marketDescription": "Mobile developers engineer high-performance native user interfaces. Focus heavily on native device patterns, compilation tools, and app store lifecycles."
+  },
+  "cto": {
+   "title": "Chief Technology Officer (CTO)",
+   "required": [
+    "CTO",
+    "Technology Strategy",
+    "Engineering Leadership",
+    "Technical Architecture",
+    "R&D",
+    "Product Scaling",
+    "Team Building",
+    "Budgeting",
+    "Technical Vision",
+    "Mergers & Acquisitions",
+    "Executive Communication",
+    "Vendor Management"
+   ],
+   "legacy": [
+    "Writing Code",
+    "Manual Testing",
+    "Jira Ticket Creation",
+    "Note Taking",
+    "Excel"
+   ],
+   "marketDescription": "Executive tech leadership is focused on operational margins, scaling tech strategy, and scaling talent. Highlight high-level technology roadmaps rather than line-by-line coding."
+  },
+  "ciso": {
+   "title": "Chief Information Security Officer (CISO)",
+   "required": [
+    "CISO",
+    "Information Security Strategy",
+    "Risk Management",
+    "Compliance",
+    "ISO 27001",
+    "SOC 2",
+    "GDPR",
+    "Security Auditing",
+    "Incident Command",
+    "Security Governance",
+    "Executive Communication",
+    "Enterprise Risk"
+   ],
+   "legacy": [
+    "Manual Scanning",
+    "Firewall Config",
+    "Customer Support",
+    "Data Entry"
+   ],
+   "marketDescription": "CISO roles require risk management and compliance strategy. Focus heavily on regulatory policies, compliance audits, and security strategy."
+  },
+  "digital_product_designer": {
+   "title": "Digital Product Designer",
+   "required": [
+    "Product Design",
+    "UI/UX",
+    "Figma",
+    "Design Strategy",
+    "Interaction Design",
+    "Design Systems",
+    "Rapid Prototyping",
+    "User Research",
+    "Customer Journeys",
+    "SaaS Design",
+    "Mobile App Design"
+   ],
+   "legacy": [
+    "Graphic Design",
+    "Photoshop Crop",
+    "Illustrator Logos",
+    "HTML",
+    "CSS"
+   ],
+   "marketDescription": "Product design demands rigorous data integration, validation strategies, and design patterns. Move past flat graphic assets to interactive user workflows."
+  },
+  "data_engineer": {
+   "title": "Data Pipeline & Infrastructure Engineer",
+   "required": [
+    "Data Engineering",
+    "ETL Pipelines",
+    "Apache Spark",
+    "Apache Airflow",
+    "Kafka",
+    "Hadoop",
+    "SQL",
+    "Data Warehousing",
+    "Snowflake",
+    "Redshift",
+    "Python",
+    "Scala",
+    "Big Data",
+    "Data Modeling"
+   ],
+   "legacy": [
+    "Excel",
+    "Access Databases",
+    "PowerPoint",
+    "Data Entry",
+    "Word"
+   ],
+   "marketDescription": "Data Engineers build scalable data pipelines. Emphasize data orchestration, streaming protocols (Kafka), and enterprise data lake architectures."
+  },
+  "customer_success_manager": {
+   "title": "Customer Success Manager (B2B)",
+   "required": [
+    "Customer Success",
+    "B2B SaaS",
+    "Churn Reduction",
+    "Account Management",
+    "Onboarding",
+    "CRM",
+    "Salesforce",
+    "Customer Retention",
+    "Upselling",
+    "KPI Tracking",
+    "Customer Advocacy",
+    "NPS"
+   ],
+   "legacy": [
+    "Answering Phones",
+    "Typing",
+    "Data Entry",
+    "Filing",
+    "Microsoft Word"
+   ],
+   "marketDescription": "Customer Success focuses on post-sale account optimization and expansion metrics. Recruiters filter out administrative assistants, prioritizing churn protection."
+  },
+  "hr_talent_acquisition": {
+   "title": "HR & Talent Acquisition Lead",
+   "required": [
+    "Talent Acquisition",
+    "Technical Recruiting",
+    "Sourcing",
+    "Applicant Tracking Systems",
+    "ATS",
+    "Candidate Experience",
+    "Employer Branding",
+    "HR Strategy",
+    "Onboarding",
+    "Behavioral Interviewing",
+    "Compensation & Benefits"
+   ],
+   "legacy": [
+    "Filing",
+    "Answering Phones",
+    "Scheduling Meetings",
+    "Data Entry",
+    "Word"
+   ],
+   "marketDescription": "Recruitment leads orchestrate technical sourcing strategy and talent optimization. Highlight sourcing pipeline architectures over office scheduling tasks."
+  },
+  "business_analyst": {
+   "title": "Business Systems Analyst",
+   "required": [
+    "Business Analysis",
+    "Requirements Gathering",
+    "Jira",
+    "SQL",
+    "Tableau",
+    "Power BI",
+    "User Stories",
+    "Process Mapping",
+    "UML",
+    "Agile",
+    "Gap Analysis",
+    "Stakeholder Management",
+    "Data Modeling"
+   ],
+   "legacy": [
+    "Data Entry",
+    "Filing",
+    "Note Taking",
+    "Excel Macros",
+    "Word"
+   ],
+   "marketDescription": "Business Analysts map technical possibilities to process bottlenecks. Emphasize metrics dashboarding and user stories over basic text templates."
+  },
+  "systems_administrator": {
+   "title": "Systems Administrator",
+   "required": [
+    "Systems Administration",
+    "Linux",
+    "Windows Server",
+    "Active Directory",
+    "Virtualization",
+    "VMware",
+    "Hyper-V",
+    "Networking",
+    "DNS",
+    "DHCP",
+    "Shell Scripting",
+    "System Backups",
+    "IT Support"
+   ],
+   "legacy": [
+    "Answering Phones",
+    "Excel",
+    "Word",
+    "Filing",
+    "Printer Setup"
+   ],
+   "marketDescription": "System Administrators ensure enterprise systems are reliable and secure. Focus on script automation and host networking setups."
+  },
+  "devsecops_engineer": {
+   "title": "DevSecOps Security Engineer",
+   "required": [
+    "DevSecOps",
+    "CI/CD Security",
+    "SAST",
+    "DAST",
+    "Container Security",
+    "Vulnerability Scanning",
+    "SonarQube",
+    "Docker Security",
+    "AWS IAM",
+    "Compliance as Code",
+    "GitLab CI",
+    "Infrastructure Security"
+   ],
+   "legacy": [
+    "HTML",
+    "CSS",
+    "Manual Auditing",
+    "Excel",
+    "Access"
+   ],
+   "marketDescription": "DevSecOps integrates security into release pipelines. Highlight compliance-as-code and static analysis integrations."
+  },
+  "financial_analyst": {
+   "title": "Corporate Financial Analyst",
+   "required": [
+    "Financial Analyst",
+    "Corporate Finance",
+    "Financial Modeling",
+    "Valuation",
+    "M&A",
+    "FP&A",
+    "SQL",
+    "Python",
+    "Forecasting",
+    "Budgeting",
+    "Investment Banking",
+    "Capital Allocation",
+    "VBA"
+   ],
+   "legacy": [
+    "Bookkeeping",
+    "Data Entry",
+    "Word",
+    "Filing",
+    "Answering Phones"
+   ],
+   "marketDescription": "Financial analysts optimize modeling structures and predict asset allocations. Highlight advanced corporate forecasts over basic ledger logs."
+  },
+  "it_project_manager": {
+   "title": "IT Project Manager (PMP)",
+   "required": [
+    "IT Project Management",
+    "PMP",
+    "Agile",
+    "Waterfall",
+    "Jira",
+    "Scope Management",
+    "Risk Management",
+    "Budgeting",
+    "Resource Allocation",
+    "Stakeholder Communication",
+    "MS Project",
+    "Confluence",
+    "Scrum"
+   ],
+   "legacy": [
+    "Scheduling Meetings",
+    "Note Taking",
+    "Filing",
+    "Data Entry",
+    "Word"
+   ],
+   "marketDescription": "Project managers oversee budget, timeline risk, and cross-functional teams. Focus on delivery metrics over basic meeting organization."
+  },
+  "mlops_engineer": {
+   "title": "MLOps & Platform Engineer",
+   "required": [
+    "MLOps",
+    "Kubeflow",
+    "MLflow",
+    "DVC",
+    "CI/CD",
+    "AWS SageMaker",
+    "Docker",
+    "Kubernetes",
+    "Feature Store",
+    "Model Monitoring",
+    "Python",
+    "Airflow",
+    "BentoML",
+    "Triton"
+   ],
+   "legacy": [
+    "Excel",
+    "Word",
+    "HTML",
+    "CSS",
+    "Manual Testing"
+   ],
+   "marketDescription": "MLOps engineers codify machine learning lifecycles. Emphasize platform orchestration, vector scaling, and automation pipelines over static documentation."
+  },
+  "data_architect": {
+   "title": "Enterprise Data Architect",
+   "required": [
+    "Data Architecture",
+    "Data Modeling",
+    "Data Governance",
+    "Snowflake",
+    "Databricks",
+    "ERD",
+    "Data Lake",
+    "Schema Design",
+    "MDM",
+    "SQL",
+    "NoSQL",
+    "Enterprise Data Strategy",
+    "Data Lineage"
+   ],
+   "legacy": [
+    "Excel",
+    "Filing",
+    "Note Taking",
+    "Word",
+    "Data Entry"
+   ],
+   "marketDescription": "Data Architects structure structural business hierarchies. Recruiter alignments focus entirely on data warehousing systems over general reporting utilities."
+  },
+  "penetration_tester": {
+   "title": "Penetration Tester (Red Teamer)",
+   "required": [
+    "Penetration Testing",
+    "Metasploit",
+    "Kali Linux",
+    "Burp Suite",
+    "Ethical Hacking",
+    "Red Teaming",
+    "Vulnerability Exploitation",
+    "OWASP Top 10",
+    "Reverse Engineering",
+    "Nmap",
+    "Scripting",
+    "OSCP"
+   ],
+   "legacy": [
+    "Customer Support",
+    "Data Entry",
+    "Word",
+    "Excel"
+   ],
+   "marketDescription": "Red Teamers perform simulated breaches. Highlight tactical network exploits, script writing, and vulnerabilities auditing over basic helpdesk tasks."
+  },
+  "security_architect": {
+   "title": "Enterprise Security Architect",
+   "required": [
+    "Security Architecture",
+    "Zero Trust",
+    "IAM",
+    "SABSA",
+    "Cloud Security",
+    "Cryptography",
+    "Enterprise Risk",
+    "Threat Modeling",
+    "CISSP",
+    "Network Security",
+    "Security Policies",
+    "Compliance"
+   ],
+   "legacy": [
+    "Excel",
+    "cPanel",
+    "FTP",
+    "Manual Data Entry"
+   ],
+   "marketDescription": "Security Architects govern enterprise threat portfolios. Show robust Zero-Trust strategies rather than firewall installations."
+  },
+  "site_reliability_engineer": {
+   "title": "Site Reliability Engineer (SRE)",
+   "required": [
+    "SRE",
+    "Kubernetes",
+    "Terraform",
+    "Prometheus",
+    "Grafana",
+    "Chaos Engineering",
+    "Incident Response",
+    "Linux",
+    "Bash",
+    "Go",
+    "Python",
+    "SLOs/SLIs",
+    "Post-Mortems",
+    "High Availability"
+   ],
+   "legacy": [
+    "Manual Testing",
+    "HTML",
+    "CSS",
+    "Dreamweaver",
+    "Word"
+   ],
+   "marketDescription": "SREs treat operations as software problems. Focus on latency reduction, automated scale tools, and system SLO metrics."
+  },
+  "frontend_architect": {
+   "title": "Lead Front-End Architect",
+   "required": [
+    "React",
+    "Next.js",
+    "Vue.js",
+    "TypeScript",
+    "Micro-Frontends",
+    "Design Systems",
+    "Web Performance",
+    "Webpack",
+    "Vite",
+    "CSS Architecture",
+    "Tailwind",
+    "State Management",
+    "Monorepos"
+   ],
+   "legacy": [
+    "jQuery",
+    "Bootstrap",
+    "WordPress",
+    "PHP",
+    "Dreamweaver"
+   ],
+   "marketDescription": "Front-End Architects structure complex clientside user sessions. Emphasize micro-framework configurations and state trees rather than static styling."
+  },
+  "embedded_software_engineer": {
+   "title": "Embedded Systems Developer",
+   "required": [
+    "C",
+    "C++",
+    "RTOS",
+    "Microcontrollers",
+    "ARM",
+    "SPI",
+    "I2C",
+    "UART",
+    "Bare-Metal",
+    "Device Drivers",
+    "Firmware",
+    "Logic Analyzers",
+    "Oscilloscope",
+    "IoT"
+   ],
+   "legacy": [
+    "HTML",
+    "CSS",
+    "WordPress",
+    "Excel",
+    "PowerPoint"
+   ],
+   "marketDescription": "Embedded developers program directly on silicon. Emphasize hardware registers, driver engineering, and RTOS configurations."
+  },
+  "firmware_engineer": {
+   "title": "Firmware Engineer",
+   "required": [
+    "Firmware",
+    "C",
+    "Assembly",
+    "RTOS",
+    "Bootloaders",
+    "Hardware-Software Integration",
+    "ARM Cortex",
+    "FPGA",
+    "Verilog",
+    "Oscilloscope",
+    "Memory Management",
+    "Embedded Systems"
+   ],
+   "legacy": [
+    "HTML",
+    "CSS",
+    "Excel",
+    "Word",
+    "Filing"
+   ],
+   "marketDescription": "Firmware experts build core system logic. Show bare-metal execution depth over standard web styling systems."
+  },
+  "iot_solutions_architect": {
+   "title": "IoT Solutions Architect",
+   "required": [
+    "IoT",
+    "MQTT",
+    "CoAP",
+    "Edge Computing",
+    "AWS IoT",
+    "Azure IoT",
+    "Embedded Systems",
+    "Wireless Protocols",
+    "Zigbee",
+    "LoraWAN",
+    "Smart Devices",
+    "Sensor Networks",
+    "Gateway Architecture"
+   ],
+   "legacy": [
+    "WordPress",
+    "FTP",
+    "cPanel",
+    "Excel",
+    "Word"
+   ],
+   "marketDescription": "IoT Architects design unified sensor topologies. Focus on micro-protocol architectures and massive mesh networks."
+  },
+  "vr_ar_developer": {
+   "title": "XR/VR/AR Developer",
+   "required": [
+    "Unity",
+    "Unreal Engine",
+    "C#",
+    "C++",
+    "ARKit",
+    "ARCore",
+    "WebXR",
+    "3D Math",
+    "Spatial Computing",
+    "Shader Programming",
+    "Oculus SDK",
+    "Blender",
+    "Interaction Design"
+   ],
+   "legacy": [
+    "WordPress",
+    "HTML",
+    "CSS",
+    "Canva",
+    "Data Entry"
+   ],
+   "marketDescription": "XR developers build spatial user interfaces. Highlight real-time rendering logic and vector geometry over common website templates."
+  },
+  "vpe": {
+   "title": "Vice President of Engineering (VPE)",
+   "required": [
+    "Engineering Leadership",
+    "Technical Strategy",
+    "Organizational Design",
+    "Scaled Agile",
+    "System Architecture",
+    "Budget Allocation",
+    "Career Development",
+    "Executive Leadership",
+    "Recruiting Strategy",
+    "Delivery Management",
+    "Resource Planning"
+   ],
+   "legacy": [
+    "Writing Code",
+    "Manual Testing",
+    "Note Taking",
+    "Excel",
+    "Jira ticket edit"
+   ],
+   "marketDescription": "VPEs govern organizational structures and operational velocity. Highlight capital efficiency, team layouts, and technical roadmap delivery."
+  },
+  "chief_data_officer": {
+   "title": "Chief Data Officer (CDO)",
+   "required": [
+    "CDO",
+    "Data Strategy",
+    "Data Governance",
+    "Information Architecture",
+    "Data Monetization",
+    "Enterprise Risk",
+    "MDM",
+    "Compliance",
+    "Business Intelligence",
+    "Analytics Strategy",
+    "Executive Leadership",
+    "Corporate Strategy"
+   ],
+   "legacy": [
+    "SQL Querying",
+    "Data Entry",
+    "Excel Macros",
+    "Filing",
+    "Word"
+   ],
+   "marketDescription": "Chief Data Officers treat data as a strategic corporate asset. Show data valuation and corporate governance rather than simple query writing."
+  },
+  "chief_product_officer": {
+   "title": "Chief Product Officer (CPO)",
+   "required": [
+    "CPO",
+    "Product Strategy",
+    "Product Vision",
+    "Portfolio Management",
+    "Market Disruption",
+    "GTM Strategy",
+    "Executive Leadership",
+    "Product Organization Design",
+    "Mergers & Acquisitions",
+    "Pricing Strategy",
+    "Growth Marketing"
+   ],
+   "legacy": [
+    "Jira tickets",
+    "Wireframing",
+    "Excel",
+    "Meeting Scheduling",
+    "Note Taking"
+   ],
+   "marketDescription": "CPOs define product categories and market strategies. Emphasize portfolio margin structures and market transformations."
+  },
+  "it_director": {
+   "title": "Director of Information Technology",
+   "required": [
+    "IT Leadership",
+    "Enterprise Systems",
+    "Budgeting",
+    "Vendor Management",
+    "IT Governance",
+    "Infrastructure Strategy",
+    "Disaster Recovery",
+    "SaaS Operations",
+    "Information Security",
+    "Team Building",
+    "Asset Management"
+   ],
+   "legacy": [
+    "Installing RAM",
+    "Printer setup",
+    "Answering phones",
+    "Excel",
+    "Filing"
+   ],
+   "marketDescription": "IT Directors oversee global enterprise networks. Highlight operational continuity and infrastructure strategy over desktop maintenance."
+  },
+  "delivery_manager": {
+   "title": "Agile Delivery Manager",
+   "required": [
+    "Delivery Management",
+    "Agile Delivery",
+    "Scrum",
+    "Kanban",
+    "Jira",
+    "Resource Allocation",
+    "Roadmap Execution",
+    "Dependency Mapping",
+    "Conflict Resolution",
+    "Process Optimization",
+    "Metrics & Reporting",
+    "Agile Coach"
+   ],
+   "legacy": [
+    "Excel Formulas",
+    "Note Taking",
+    "Filing",
+    "Meeting Scheduling",
+    "Data Entry"
+   ],
+   "marketDescription": "Delivery Managers accelerate process throughput. Recruiter validations value dependency mapping and pipeline optimizations."
+  },
+  "program_manager": {
+   "title": "Technical Program Manager (TPM)",
+   "required": [
+    "Program Management",
+    "Cross-Functional Leadership",
+    "Risk Management",
+    "Dependency Mapping",
+    "Technical Strategy",
+    "Jira",
+    "Agile",
+    "Scale Delivery",
+    "Stakeholder Communication",
+    "System Design",
+    "Scope Definition"
+   ],
+   "legacy": [
+    "Meeting Scheduling",
+    "Note Taking",
+    "Data Entry",
+    "Filing",
+    "Word"
+   ],
+   "marketDescription": "TPMs run highly complex system integrations. Emphasize scope management and dependency diagrams over simple note taking."
+  },
+  "customer_experience_director": {
+   "title": "Customer Experience (CX) Director",
+   "required": [
+    "Customer Experience",
+    "CX Strategy",
+    "Customer Journey Mapping",
+    "User Research",
+    "NPS",
+    "Customer Success",
+    "SaaS Operations",
+    "Voice of Customer",
+    "Design Thinking",
+    "Brand Strategy",
+    "Analytics"
+   ],
+   "legacy": [
+    "Answering Phones",
+    "Filing",
+    "Typing",
+    "Word",
+    "Data Entry"
+   ],
+   "marketDescription": "CX Directors govern retention and loyalty vectors. Emphasize design thinking and customer analytics over administrative support."
+  },
+  "product_marketing_manager": {
+   "title": "Product Marketing Manager (PMM)",
+   "required": [
+    "Product Marketing",
+    "GTM Strategy",
+    "Market Segmentation",
+    "Competitive Analysis",
+    "Product Positioning",
+    "Sales Enablement",
+    "Buyer Personas",
+    "Pricing Strategy",
+    "Copywriting",
+    "Product Launches",
+    "Value Metrics"
+   ],
+   "legacy": [
+    "Social Media Posting",
+    "Canva Graphics",
+    "Typing",
+    "Filing",
+    "Data Entry"
+   ],
+   "marketDescription": "PMMs establish product categories and launches. Highlight buyer personas, competitive analysis, and sales enablement frameworks."
+  },
+  "brand_strategist": {
+   "title": "Brand Strategist",
+   "required": [
+    "Brand Strategy",
+    "Brand Positioning",
+    "Market Research",
+    "Consumer Insights",
+    "Brand Identity",
+    "Narrative Architecture",
+    "Marketing Strategy",
+    "Competitive Strategy",
+    "Campaign Strategy",
+    "SaaS Branding"
+   ],
+   "legacy": [
+    "Social Media Posting",
+    "Canva",
+    "Filing",
+    "Answering Phones",
+    "Word"
+   ],
+   "marketDescription": "Brand Strategists define enterprise narratives. Emphasize competitive positioning, consumer insights, and campaign strategies."
+  },
+  "creative_director": {
+   "title": "Creative Director",
+   "required": [
+    "Creative Direction",
+    "Brand Strategy",
+    "Design Leadership",
+    "Copywriting",
+    "Art Direction",
+    "Concept Development",
+    "Campaign Strategy",
+    "Design Systems",
+    "Visual Storytelling",
+    "UX/UI Design"
+   ],
+   "legacy": [
+    "Photoshop cropping",
+    "Typing",
+    "Data Entry",
+    "Excel",
+    "Word"
+   ],
+   "marketDescription": "Creative Directors govern brand aesthetics. Emphasize art direction, creative strategies, and interactive stories."
+  },
+  "content_strategist": {
+   "title": "Content Strategist & Content Architect",
+   "required": [
+    "Content Strategy",
+    "Content Architecture",
+    "Copywriting",
+    "SEO",
+    "Content Marketing",
+    "Narrative Design",
+    "Editorial Calendar",
+    "B2B Content",
+    "Conversion Rate Optimization",
+    "UX Writing"
+   ],
+   "legacy": [
+    "Typing",
+    "Filing",
+    "Social Media Posting",
+    "Excel",
+    "Word"
+   ],
+   "marketDescription": "Content Strategists manage digital editorial value. Focus on user onboarding content strategy and organic SEO search pipelines."
+  },
+  "financial_risk_manager": {
+   "title": "Financial Risk Manager (FRM)",
+   "required": [
+    "Financial Risk",
+    "FRM",
+    "Risk Modeling",
+    "VaR",
+    "Credit Risk",
+    "Market Risk",
+    "Compliance",
+    "Stress Testing",
+    "Financial Modeling",
+    "Quantitative Analysis",
+    "Capital Allocation"
+   ],
+   "legacy": [
+    "Bookkeeping",
+    "Excel Formulas",
+    "Data Entry",
+    "Filing",
+    "Answering Phones"
+   ],
+   "marketDescription": "FRM professionals design risk portfolios. Highlight asset valuation modeling and stress tests over bookkeeping."
+  },
+  "investment_analyst": {
+   "title": "Venture Capital / PE Analyst",
+   "required": [
+    "Venture Capital",
+    "Private Equity",
+    "Valuation",
+    "Due Diligence",
+    "Financial Modeling",
+    "Market Research",
+    "Deal Sourcing",
+    "M&A",
+    "Equity Research",
+    "Cap Table",
+    "Investment Thesis"
+   ],
+   "legacy": [
+    "Excel Data Entry",
+    "Word",
+    "Filing",
+    "Answering Phones",
+    "Note Taking"
+   ],
+   "marketDescription": "Investment Analysts screen capitalization models. Highlight deal diligence and corporate financial architecture."
+  },
+  "legal_tech_consultant": {
+   "title": "Legal Tech Consultant",
+   "required": [
+    "Legal Tech",
+    "Legal Operations",
+    "Contract Lifecycle Management",
+    "E-Discovery",
+    "Process Automation",
+    "Legal Systems",
+    "Information Governance",
+    "Compliance",
+    "Enterprise Software"
+   ],
+   "legacy": [
+    "Word",
+    "Filing",
+    "Note Taking",
+    "Excel",
+    "Answering Phones"
+   ],
+   "marketDescription": "Legal Tech Specialists automate legal processes. Focus on process automation, contract tools, and system audits."
+  },
+  "business_development_director": {
+   "title": "Director of Business Development",
+   "required": [
+    "Business Development",
+    "Strategic Partnerships",
+    "Enterprise Sales",
+    "GTM Strategy",
+    "Deal Structuring",
+    "Contract Negotiation",
+    "Executive Relationship Management",
+    "Pipeline Growth",
+    "B2B SaaS"
+   ],
+   "legacy": [
+    "Cold Calling",
+    "Excel",
+    "Data Entry",
+    "Answering Phones",
+    "Filing"
+   ],
+   "marketDescription": "Business Development Leads design strategic partnerships. Highlight deal structuring and contract negotiations over cold calling."
+  },
+  "operations_director": {
+   "title": "Director of Operations",
+   "required": [
+    "Operations Management",
+    "Process Optimization",
+    "KPIs & Metrics",
+    "Resource Planning",
+    "Budgeting",
+    "Scaling Operations",
+    "Supply Chain",
+    "Cross-Functional Leadership",
+    "Enterprise Strategy"
+   ],
+   "legacy": [
+    "Filing",
+    "Typing",
+    "Answering Phones",
+    "Jira Tickets",
+    "Word"
+   ],
+   "marketDescription": "Operations Directors scale operational matrices. Focus on cost optimization and enterprise logistics strategies."
+  },
+  "scrum_coach": {
+   "title": "Enterprise Agile Coach",
+   "required": [
+    "Agile Coaching",
+    "Scaled Agile",
+    "SAFe",
+    "Organizational Transformation",
+    "Scrum",
+    "Kanban",
+    "Leadership Coaching",
+    "Facilitation",
+    "Change Management",
+    "Team Maturity"
+   ],
+   "legacy": [
+    "Meeting Scheduling",
+    "Note Taking",
+    "Excel",
+    "Jira tickets",
+    "Filing"
+   ],
+   "marketDescription": "Agile Coaches govern organizational change. Highlight transformation blueprints and leadership coaching over task management."
+  },
+  "bi_architect": {
+   "title": "Business Intelligence Architect",
+   "required": [
+    "BI Architecture",
+    "Data Warehousing",
+    "Tableau",
+    "Power BI",
+    "SQL",
+    "ETL",
+    "Data Modeling",
+    "Data Visualization",
+    "SSAS",
+    "SSIS",
+    "Metadata Management",
+    "Enterprise Reporting"
+   ],
+   "legacy": [
+    "Data Entry",
+    "Filing",
+    "Note Taking",
+    "Excel Sheets",
+    "Word"
+   ],
+   "marketDescription": "BI Architects design decision engines. Highlight enterprise data warehouses and metadata modeling."
+  },
+  "cloud_security_engineer": {
+   "title": "Cloud Security Engineer",
+   "required": [
+    "Cloud Security",
+    "AWS IAM",
+    "Terraform Security",
+    "Kubernetes Security",
+    "DevSecOps",
+    "Vulnerability Management",
+    "CloudTrail",
+    "GuardDuty",
+    "Security Auditing",
+    "Compliance"
+   ],
+   "legacy": [
+    "Excel",
+    "Manual Auditing",
+    "Word",
+    "Filing",
+    "Answering Phones"
+   ],
+   "marketDescription": "Cloud Security Engineers safeguard microservices. Highlight infrastructure-as-code validation and policy audits."
+  },
+  "devops_manager": {
+   "title": "DevOps Manager",
+   "required": [
+    "DevOps Leadership",
+    "Site Reliability",
+    "Cloud Strategy",
+    "CI/CD Orchestration",
+    "Infrastructure Strategy",
+    "Team Management",
+    "Budgeting",
+    "Agile Delivery",
+    "SRE Governance"
+   ],
+   "legacy": [
+    "Manual Testing",
+    "HTML",
+    "CSS",
+    "Note Taking",
+    "Excel"
+   ],
+   "marketDescription": "DevOps Managers oversee platform delivery. Highlight infrastructure strategies, cloud budgets, and SRE governance."
+  },
+  "educator_teacher": {
+   "title": "High School Educator / Teacher",
+   "required": [
+    "Curriculum Development",
+    "Pedagogical Frameworks",
+    "Classroom Management",
+    "Lesson Planning",
+    "Student Assessments",
+    "Educational Technology",
+    "EdTech",
+    "Differentiated Instruction",
+    "Special Education",
+    "Parent Communication",
+    "Academic Advising",
+    "STEM Education",
+    "Literacy Development",
+    "Interactive Learning"
+   ],
+   "legacy": [
+    "Babysitting",
+    "Word Processing",
+    "Typing",
+    "Excel",
+    "Filing"
+   ],
+   "marketDescription": "Educational leaders construct modern curricula, manage classrooms, and employ pedagogy frameworks. Move past simple tutoring to systemic learning designs."
+  },
+  "attorney_lawyer": {
+   "title": "Corporate Attorney / Lawyer",
+   "required": [
+    "Corporate Law",
+    "Legal Writing",
+    "Contract Negotiation",
+    "Dispute Resolution",
+    "Legal Compliance",
+    "Risk Assessment",
+    "Due Diligence",
+    "Intellectual Property",
+    "IP Strategy",
+    "Mergers & Acquisitions",
+    "Legal Advocacy",
+    "Case Analysis",
+    "Legal Auditing"
+   ],
+   "legacy": [
+    "Typing",
+    "Note Taking",
+    "Filing",
+    "Answering Phones",
+    "Scheduling"
+   ],
+   "marketDescription": "Legal authorities govern corporate compliance, contract blueprints, risk management, and litigation strategies. Focus heavily on legal engineering over basic document filing."
+  },
+  "technical_writer_author": {
+   "title": "Professional Author / Writer",
+   "required": [
+    "Creative Writing",
+    "Narrative Architecture",
+    "Book Publishing",
+    "Self-Publishing",
+    "Copywriting",
+    "Editing",
+    "Content Strategy",
+    "Storytelling",
+    "Manuscript Preparation",
+    "Character Development",
+    "Creative Direction",
+    "Intellectual Property",
+    "Author Branding",
+    "Ghostwriting",
+    "Book Marketing"
+   ],
+   "legacy": [
+    "Social Media Posting",
+    "Canva Graphics",
+    "Data Entry",
+    "Word"
+   ],
+   "marketDescription": "Authors structure complex narratives, publish books, and manage creative intellectual properties. Highlight editorial governance over basic blog posting."
+  },
+  "academic_professor": {
+   "title": "Academic Professor / Researcher",
+   "required": [
+    "Higher Education",
+    "Academic Research",
+    "Scholarly Publishing",
+    "Peer Review",
+    "Grant Writing",
+    "Curriculum Design",
+    "Higher Ed Pedagogy",
+    "Lectures",
+    "Scientific Methodology",
+    "Academic Governance",
+    "Thesis Advising",
+    "Data Analysis",
+    "Symposia Presentation"
+   ],
+   "legacy": [
+    "Grading Papers",
+    "Word Processing",
+    "Typing",
+    "Excel",
+    "Note Taking"
+   ],
+   "marketDescription": "University professors lead scholarly research, publish peer-reviewed papers, and govern academic divisions. Highlight peer-reviewed contributions over standard tutoring."
+  },
+  "mathematician": {
+   "title": "Research Mathematician",
+   "required": [
+    "Mathematical Modeling",
+    "Abstract Algebra",
+    "Calculus",
+    "Linear Algebra",
+    "Statistical Analysis",
+    "Algorithmic Design",
+    "Cryptography",
+    "Quantitative Research",
+    "Numerical Analysis",
+    "Operations Research",
+    "R",
+    "MATLAB",
+    "Mathematical Proofs",
+    "Optimization Theory"
+   ],
+   "legacy": [
+    "Excel",
+    "Bookkeeping",
+    "Data Entry",
+    "Word",
+    "Filing"
+   ],
+   "marketDescription": "Mathematicians structure quantitative algorithms, statistical proofs, and cryptographic architectures. Focus on numerical engineering over spreadsheets."
+  },
+  "physicist": {
+   "title": "Research Physicist",
+   "required": [
+    "Computational Physics",
+    "Thermodynamics",
+    "Quantum Mechanics",
+    "Electromagnetism",
+    "Experimental Physics",
+    "Data Analysis",
+    "Mathematical Modeling",
+    "MATLAB",
+    "Python",
+    "LabVIEW",
+    "Scientific Computing",
+    "Statistical Modeling",
+    "Mechanics",
+    "Physics Simulations"
+   ],
+   "legacy": [
+    "Excel",
+    "Customer Support",
+    "Word",
+    "Filing",
+    "Data Entry"
+   ],
+   "marketDescription": "Physicists engineer computational physics models, thermodynamics setups, and experimental systems. Focus on advanced simulations over desktop support."
+  },
+  "historian": {
+   "title": "Academic Historian / Archivist",
+   "required": [
+    "Historical Research",
+    "Archival Management",
+    "Primary Source Analysis",
+    "Scholarly Writing",
+    "Academic Research",
+    "Cultural Heritage",
+    "Curatorial Practice",
+    "Historiography",
+    "Document Preservation",
+    "Public History",
+    "Qualitative Analysis",
+    "Oral History"
+   ],
+   "legacy": [
+    "Social Media Posting",
+    "Word",
+    "Typing",
+    "Answering Phones"
+   ],
+   "marketDescription": "Historians model historical trends, analyze archival primary sources, and publish cultural research papers. Highlight historical analysis over general blogging."
+  },
+  "medical_doctor": {
+   "title": "Medical Doctor (MD / GP)",
+   "required": [
+    "Clinical Diagnostics",
+    "Patient Care",
+    "Medical Ethics",
+    "Internal Medicine",
+    "Family Medicine",
+    "Electronic Health Records",
+    "EHR",
+    "Pharmacology",
+    "Preventative Medicine",
+    "Medical Education",
+    "Clinical Governance",
+    "Diagnostic Medicine",
+    "Cardiology"
+   ],
+   "legacy": [
+    "Medical Scribing",
+    "Excel",
+    "Typing",
+    "Data Entry",
+    "Answering Phones"
+   ],
+   "marketDescription": "Doctors formulate clinical diagnostics, medical guidelines, and patient treatment models. Highlight specialized clinical governance over basic medical scribe."
+  },
+  "medical_surgeon": {
+   "title": "Medical Surgeon (Specialist)",
+   "required": [
+    "Surgical Procedures",
+    "Operating Theater",
+    "Patient Safety",
+    "Medical Robotics",
+    "Minimally Invasive Surgery",
+    "Surgical Oncology",
+    "Trauma Surgery",
+    "Anatomy",
+    "Orthopedics",
+    "Post-Operative Care",
+    "Clinical Research",
+    "Pre-Operative Assessment"
+   ],
+   "legacy": [
+    "Answering Phones",
+    "Excel",
+    "Scribing",
+    "Customer Service",
+    "Word"
+   ],
+   "marketDescription": "Surgeons orchestrate highly complex operating theater setups and surgical plans. Focus on advanced procedures over general practice."
+  },
+  "executive_coach": {
+   "title": "Executive Leadership Coach",
+   "required": [
+    "Executive Coaching",
+    "Leadership Development",
+    "Emotional Intelligence",
+    "Strategic Communication",
+    "Conflict Resolution",
+    "Change Management",
+    "Team Dynamics",
+    "Talent Development",
+    "Corporate Strategy",
+    "Feedback Delivery",
+    "Facilitation"
+   ],
+   "legacy": [
+    "Excel",
+    "Scheduling Meetings",
+    "Note Taking",
+    "Word",
+    "Filing"
+   ],
+   "marketDescription": "Coaches facilitate organizational leadership changes, executive communication blueprints, and management frameworks. Move past standard mentoring."
+  },
+  "journalist": {
+   "title": "Investigative Journalist / Reporter",
+   "required": [
+    "Investigative Journalism",
+    "News Reporting",
+    "Feature Writing",
+    "Copywriting",
+    "Editing",
+    "Media Relations",
+    "Broadcast Journalism",
+    "Media Law",
+    "Primary Source Interviews",
+    "Fact-Checking",
+    "Digital Media",
+    "Content Curation",
+    "Narrative Journalism"
+   ],
+   "legacy": [
+    "Blogging",
+    "Canva Graphics",
+    "Word",
+    "Data Entry",
+    "Excel"
+   ],
+   "marketDescription": "Journalists conduct primary source interviews, investigative writing, and editorial curation. Focus on rigorous reporting over simple community blogging."
+  },
+  "psychologist": {
+   "title": "Clinical Psychologist / Therapist",
+   "required": [
+    "Clinical Psychology",
+    "Psychological Assessment",
+    "Psychotherapy",
+    "Cognitive Behavioral Therapy",
+    "CBT",
+    "Mental Health",
+    "Counseling",
+    "Crisis Intervention",
+    "Diagnostic Practice",
+    "Treatment Planning",
+    "Ethics"
+   ],
+   "legacy": [
+    "Note Taking",
+    "Scheduling",
+    "Word Processing",
+    "Excel",
+    "Data Entry"
+   ],
+   "marketDescription": "Therapists manage clinical assessments, cognitive behavioral models, and psychological counseling. Highlight therapeutic clinical governance over mentoring."
+  },
+  "financial_advisor": {
+   "title": "Certified Financial Planner / Advisor",
+   "required": [
+    "Financial Planning",
+    "Wealth Management",
+    "Asset Allocation",
+    "Retirement Strategy",
+    "Investment Advisory",
+    "Tax Strategy",
+    "Risk Management",
+    "Estate Planning",
+    "Client Relationship Management",
+    "Portfolio Optimization",
+    "CFP"
+   ],
+   "legacy": [
+    "Bookkeeping",
+    "Data Entry",
+    "Word",
+    "Filing",
+    "Answering Phones"
+   ],
+   "marketDescription": "Financial advisors structure asset allocations, wealth management portfolios, and retirement strategies. Focus on capital planning over basic bookkeeping."
+  },
+  "architect_structural": {
+   "title": "Structural Architect (Buildings)",
+   "required": [
+    "Architecture Design",
+    "Revit",
+    "AutoCAD",
+    "Building Information Modeling",
+    "BIM",
+    "Building Codes",
+    "Construction Documentation",
+    "Spatial Planning",
+    "Visual Design",
+    "Blueprint Design",
+    "Structural Integration",
+    "Design Strategy"
+   ],
+   "legacy": [
+    "Graphic Design",
+    "Excel",
+    "Word",
+    "Manual Drafting",
+    "cPanel"
+   ],
+   "marketDescription": "Structural architects govern blueprint designs, spatial layouts, and construction planning. Highlight building design systems over flat drafts."
+  },
+  "public_relations": {
+   "title": "Public Relations (PR) Director",
+   "required": [
+    "Public Relations",
+    "Media Relations",
+    "Strategic Communication",
+    "Crisis Management",
+    "Press Releases",
+    "Brand Management",
+    "Event Strategy",
+    "Corporate Communication",
+    "Stakeholder Engagement",
+    "Media Campaigns",
+    "Reputation Management"
+   ],
+   "legacy": [
+    "Social Media Posting",
+    "Canva Graphics",
+    "Word",
+    "Filing",
+    "Data Entry"
+   ],
+   "marketDescription": "PR Directors govern brand reputation, media crisis responses, and corporate press strategies. Focus on crisis strategy over simple community posting."
+  },
+  "human_resources_director": {
+   "title": "Director of Human Resources",
+   "required": [
+    "HR Strategy",
+    "Employee Relations",
+    "Organizational Development",
+    "Talent Management",
+    "Workforce Planning",
+    "HR Compliance",
+    "Compensation & Benefits",
+    "Performance Management",
+    "Succession Planning",
+    "Executive Recruiting",
+    "Change Management"
+   ],
+   "legacy": [
+    "Scheduling Meetings",
+    "Note Taking",
+    "Excel",
+    "Jira",
+    "Filing"
+   ],
+   "marketDescription": "HR Directors govern organizational culture, workforce allocations, and talent policies. Focus on talent optimization strategy over secretarial tasks."
+  },
+  "economist": {
+   "title": "Research Economist / Policy Analyst",
+   "required": [
+    "Economics",
+    "Econometrics",
+    "Quantitative Research",
+    "Policy Analysis",
+    "Statistical Analysis",
+    "Financial Modeling",
+    "Data Analysis",
+    "Forecasting",
+    "R",
+    "Python",
+    "SQL",
+    "Academic Writing",
+    "Microeconomics",
+    "Macroeconomics"
+   ],
+   "legacy": [
+    "Bookkeeping",
+    "Data Entry",
+    "Word",
+    "Filing",
+    "Excel"
+   ],
+   "marketDescription": "Economists evaluate econometric pipelines, financial forecasts, and public policy impact. Focus on macro modeling over simple bookkeeping."
+  },
+  "graphic_artist": {
+   "title": "Fine Artist / Illustrator",
+   "required": [
+    "Visual Art",
+    "Illustration",
+    "Fine Art",
+    "Creative Direction",
+    "Digital Illustration",
+    "Visual Storytelling",
+    "Concept Art",
+    "Adobe Photoshop",
+    "Painting",
+    "Concept Development",
+    "Graphic Illustration",
+    "Visual Branding"
+   ],
+   "legacy": [
+    "cPanel",
+    "HTML",
+    "CSS",
+    "Excel",
+    "Word",
+    "Photoshop Crop"
+   ],
+   "marketDescription": "Visual artists govern visual storytelling, creative illustration, and fine art commissions. Focus on creative design systems over simple cropping."
+  },
+  "translator_linguist": {
+   "title": "Professional Translator / Linguist",
+   "required": [
+    "Translation",
+    "Linguistics",
+    "Localization",
+    "Editing",
+    "Proofreading",
+    "Language Instruction",
+    "Subtitling",
+    "Interpretation",
+    "Intercultural Communication",
+    "Language Services",
+    "Creative Copywriting",
+    "Transcription"
+   ],
+   "legacy": [
+    "Typing",
+    "Note Taking",
+    "Word Processing",
+    "Answering Phones",
+    "Filing"
+   ],
+   "marketDescription": "Linguists govern systematic translation, cognitive linguistics, and localized narrative adaptations. Focus on linguistics engineering over simple word typing."
+  },
+  "real_estate_broker": {
+   "title": "Commercial Real Estate Broker",
+   "required": [
+    "Commercial Real Estate",
+    "Property Valuation",
+    "Lease Negotiation",
+    "Real Estate Investment",
+    "Deal Structuring",
+    "Market Analysis",
+    "Contract Negotiation",
+    "B2B Sales",
+    "Portfolio Optimization",
+    "Due Diligence",
+    "Financial Modeling"
+   ],
+   "legacy": [
+    "Cold Calling",
+    "Excel",
+    "Data Entry",
+    "Filing",
+    "Word"
+   ],
+   "marketDescription": "Commercial brokers structure capital asset transactions, lease negotiations, and real estate investments. Focus on property asset valuation over basic cold calls."
+  }
+ }
+}

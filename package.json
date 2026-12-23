@@ -4,6 +4,10 @@
   "description": "Score and sharpen your LinkedIn profile against role benchmarks.",
   "scripts": {
     "test": "node --test tests/*.test.js",
-    "test:coverage": "node --test --experimental-test-coverage --test-coverage-exclude='tests/**' --test-coverage-include='*.js' --test-coverage-lines=100 --test-coverage-branches=100 --test-coverage-functions=100 tests/*.test.js"
+    "test:coverage": "node --test --experimental-test-coverage --test-coverage-exclude='tests/**' --test-coverage-include='*.js' --test-coverage-include='expert/*.js' --test-coverage-include='app/*.js' --test-coverage-lines=100 --test-coverage-branches=100 --test-coverage-functions=100 tests/*.test.js",
+    "check:lines": "node scripts/check-lines.js"
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0"
   }
 }
