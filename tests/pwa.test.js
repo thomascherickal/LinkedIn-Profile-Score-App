@@ -16,7 +16,7 @@ function loadWorker(fetchImpl) {
   const handlers = {};
   const self = { location: { origin: 'https://app.test' }, skipWaiting: () => (self.skipped = true), clients: { claim: () => (self.claimed = true) }, addEventListener: (type, fn) => (handlers[type] = fn) };
   const caches = { open: async () => cache, keys: async () => ['old', 'current'], delete: async (key) => (self.deleted = key) };
-  vm.runInNewContext(read('sw.js'), { self, caches, fetch: fetchImpl, URL, Response: { error: () => 'error' }, Promise });
+  vm.runInNewContext(read('sw.js'), { self, caches, fetch: fetchImpl, URL, Response: { error: () => 'error' }, Promise }, { filename: join(root, 'sw.js') });
   const fire = async (type, request) => {
     let result;
     handlers[type]({ request, waitUntil: (p) => (result = p), respondWith: (p) => (result = p) });
@@ -83,7 +83,9 @@ test('pwa-register.js registers sw.js when supported', () => {
   const calls = [];
   const navigator = { serviceWorker: { register: (url) => (calls.push(url), Promise.resolve()) } };
   const window = { addEventListener: (_type, fn) => fn() };
-  vm.runInNewContext(read('pwa-register.js'), { navigator, window });
-  vm.runInNewContext(read('pwa-register.js'), { navigator: {}, window });
+  vm.runInNewContext(read('pwa-register.js'), { navigator, window }, { filename: join(root, 'pwa-register.js') });
+  vm.runInNewContext(read('pwa-register.js'), { navigator: {}, window }, { filename: join(root, 'pwa-register.js') });
   assert.deepEqual(calls, ['sw.js']);
+  const failing = { serviceWorker: { register: () => Promise.reject(new Error('blocked')) } };
+  assert.doesNotThrow(() => vm.runInNewContext(read('pwa-register.js'), { navigator: failing, window }, { filename: join(root, 'pwa-register.js') }));
 });
