@@ -1,0 +1,8 @@
+{
+  "name": "linkedin-profile-score-app",
+  "private": true,
+  "description": "Score and sharpen your LinkedIn profile against role benchmarks.",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
